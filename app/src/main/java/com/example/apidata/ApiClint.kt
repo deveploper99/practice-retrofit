@@ -12,6 +12,6 @@ object ApiClint {
     }
 
     val apiService: ApiService by lazy {
-        retrofit.create(ApiService::class)
+        retrofit.create(ApiService::class.java)
     }
 }
